@@ -1,0 +1,56 @@
+:root {
+  --primary-color: #007bff; /* Bright blue for main action */
+  --secondary-color: #2c3e50; /* Dark color for text */
+  --background-color: #e6f7ff; /* Light blue/white for sections */
+  --header-bg: #1c4b78; /* Darker blue for the header area */
+  --font-family-sans: 'Arial', sans-serif;
+  --max-width: 1200px;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  margin: 0;
+  padding: 0;
+  background-color: #f7f9fa;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base button style */
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Primary button style (Get Started) */
+.btn-primary {
+  background-color: #00bcd4; /* A bright, welcoming teal */
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+  background-color: #00a8bd;
+}
+
+/* Secondary button style (View More Ideas) */
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+}
+
+.btn-secondary:hover {
+  background-color: #e0f7fa;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}

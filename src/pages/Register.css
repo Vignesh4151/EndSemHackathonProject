@@ -1,0 +1,35 @@
+.reg-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef3ff;
+}
+
+.reg-box {
+  width: 340px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.reg-box input,
+.reg-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.reg-box button {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  margin-top: 10px;
+}
